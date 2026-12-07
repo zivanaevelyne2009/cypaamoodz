@@ -1,0 +1,20 @@
+[
+  {
+    "title": "About You",
+    "artist": "The 1975",
+    "src": "about-you.mp3",
+    "cover": "about-you.jpg"
+  },
+  {
+    "title": "The Cure",
+    "artist": "Olivia Rodrigo",
+    "src": "the-cure.mp3",
+    "cover": "the-cure.jpg"
+  },
+  {
+    "title": "Lihat Kebunku (Taman Bunga)",
+    "artist": "Aku Jeje",
+    "src": "lihat-kebunku.mp3",
+    "cover": "lihat-kebunku.jpg"
+  }
+]
